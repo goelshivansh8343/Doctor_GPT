@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-google-genai
+langchain-ollama
+google-generativeai
+ollama
+python-dotenv
+httpx
+twilio

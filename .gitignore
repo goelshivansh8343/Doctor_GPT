@@ -1,0 +1,14 @@
+.env
+audio.mp3
+audio_ans.mp3
+uploads/
+
+venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+
+__pycache__/
+*.pyc
